@@ -389,3 +389,6 @@ https://github.com/doug-gilbert/lsscsi
 
 tmux
 https://github.com/tmux/tmux/releases/download/3.8a/tmux-3.8a.tar.gz
+
+screen
+https://ftp.gnu.org/gnu/screen/screen-5.0.3.tar.gz -- 24-11-2026
