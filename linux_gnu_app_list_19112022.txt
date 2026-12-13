@@ -386,3 +386,6 @@ https://github.com/AltraMayor/f3 -- 27-03-2026
 
 lsscsi
 https://github.com/doug-gilbert/lsscsi
+
+tmux
+https://github.com/tmux/tmux/releases/download/3.8a/tmux-3.8a.tar.gz
